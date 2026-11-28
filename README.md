@@ -1,5 +1,5 @@
 <p>
-   <img src="./assets/site-banner.png" alt="site banner" width="90%">
+   <img src="./assets/site-banner.png" alt="site banner" width="100%">
 </p>
 # 🌐 Okami-s-Web-Site
 
