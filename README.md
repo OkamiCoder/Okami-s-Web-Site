@@ -12,7 +12,7 @@ My portfolio website, showcasing my skills and contact information 💻
 *   **HTML5** - semantic structure and accessibility (A11y).
 *   **Tailwind CSS & CSS3**  - modern, adaptive, and fast styling.
 *   **Vanilla JavaScript** - interactive elements and interface logic.
-
+ 
 ## 🚀 Project Features
 - Fully responsive (Mobile First) design for all screen sizes.
 - Optimized images for fast loading.
