@@ -7,7 +7,7 @@ My portfolio website, showcasing my skills and contact information 💻
 
 ## 🔗 Link to the live site
 👉 **[View the portfolio in person](https://OkamiCoder.github.io/Okami-s-Web-Site/)**
-
+ 
 ## 🛠️ Technologies used in the development
 *   **HTML5** - semantic structure and accessibility (A11y).
 *   **Tailwind CSS & CSS3**  - modern, adaptive, and fast styling.
