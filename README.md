@@ -2,7 +2,7 @@
    <img src="./assets/site-banner.png" alt="site banner" width="100%">
 </p>
 # 🌐 Okami-s-Web-Site
-
+ 
 My portfolio website, showcasing my skills and contact information 💻
     
 ## 🔗 Link to the live site
